@@ -1,6 +1,6 @@
 """主程序：命令行四则运算计算器"""
 import sys
-from utils import add, sub, mul, div
+from utils import add, sub, mul, div, mod
 
 # 运算符 -> 函数 的映射表
 OPS = {
@@ -9,13 +9,14 @@ OPS = {
     "*": mul,
     "x": mul,
     "/": div,
+    "%": mod,
 }
 
 
 def calculate(a, op, b):
     """根据运算符调用对应函数"""
     if op not in OPS:
-        raise ValueError(f"不支持的运算符: {op}（支持 + - x /）")
+        raise ValueError(f"不支持的运算符: {op}（支持 + - x / %）")
     return OPS[op](a, b)
 
 

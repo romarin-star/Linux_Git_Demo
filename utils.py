@@ -21,3 +21,10 @@ def div(a, b):
     if b == 0:
         raise ZeroDivisionError("除数不能为 0")
     return a / b
+
+
+def mod(a, b):
+    """取余，除数为 0 时报错"""
+    if b == 0:
+        raise ZeroDivisionError("除数不能为 0")
+    return a % b
