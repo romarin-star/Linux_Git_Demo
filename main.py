@@ -37,7 +37,7 @@ def main():
         print(f"计算错误: {e}")
         return
     print(f"结果: {a} {op} {b} = {result}")
-
+    print("计算完毕")
 
 if __name__ == "__main__":
     main()
